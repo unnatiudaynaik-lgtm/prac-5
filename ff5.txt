@@ -1,2 +1,6 @@
 practicing
+<<<<<<< HEAD
 adding context
+=======
+changes after adding context
+>>>>>>> 1adc479 (changed file)
